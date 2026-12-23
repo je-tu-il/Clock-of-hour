@@ -1,8 +1,8 @@
 {
-  "width": 330,
-  "height": 330,
-  "x": 1039,
-  "y": 406,
+  "width": 660,
+  "height": 660,
+  "x": 502,
+  "y": -15,
   "dark_mode": true,
-  "desktop_mode": false
+  "desktop_mode": true
 }
